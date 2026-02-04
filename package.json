@@ -1,0 +1,28 @@
+{
+  "name": "tethersync",
+  "version": "1.0.0",
+  "description": "Production-ready offline-first synchronized music playback",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@capacitor/android": "8.0.2",
+    "@capacitor/app": "8.0.0",
+    "@capacitor/cli": "8.0.2",
+    "@capacitor/core": "8.0.2",
+    "@capacitor/haptics": "8.0.0",
+    "@capacitor/keyboard": "8.0.0",
+    "@capacitor/status-bar": "8.0.0",
+    "pinia": "^2.1.7",
+    "vue": "^3.4.15",
+    "vue-router": "^4.2.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.3",
+    "sharp": "^0.34.5",
+    "vite": "^5.0.11"
+  }
+}

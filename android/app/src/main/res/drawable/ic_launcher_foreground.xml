@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Background circle with gradient effect -->
+    <path
+        android:fillColor="#1a2f1a"
+        android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0"/>
+    
+    <!-- Inner glow ring -->
+    <path
+        android:fillColor="#00ff8833"
+        android:pathData="M54,54m-35,0a35,35 0,1 1,70 0a35,35 0,1 1,-70 0"/>
+    
+    <!-- Letter T - stylized -->
+    <path
+        android:fillColor="#00FF88"
+        android:pathData="M34,32h40v8h-16v36h-8V40h-16z"/>
+    
+    <!-- Music wave lines -->
+    <path
+        android:strokeColor="#00FF88"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M74,50 Q78,54 74,58"/>
+    <path
+        android:strokeColor="#00FF8888"
+        android:strokeWidth="1.5"
+        android:fillColor="#00000000"
+        android:pathData="M78,46 Q84,54 78,62"/>
+    <path
+        android:strokeColor="#00FF8844"
+        android:strokeWidth="1"
+        android:fillColor="#00000000"
+        android:pathData="M82,42 Q90,54 82,66"/>
+</vector>
